@@ -1,0 +1,29 @@
+﻿# Maven
+**/target/
+
+# VS Code
+.vscode/
+
+# Anciens fichiers IDE
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Secrets locaux
+.env
+.env.*
+!.env.example
+application-secrets.*
+application-local.yaml
+application-local.yml
+application-local.properties
+
+# Clés privées
+*.pem
+*.key
+
+# Windows
+Thumbs.db
+.DS_Store
